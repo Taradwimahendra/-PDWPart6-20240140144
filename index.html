@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rosé | toxic till the end</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Poppins:wght@200;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar animate-in">
+        <div class="logo">R<span>.</span></div>
+        <div class="nav-links">
+            <a href="#video">Music Video</a>
+            <a href="#audio">Audio</a>
+            <a href="#gambar">Gallery</a>
+        </div>
+    </nav>
+
+    <header class="hero animate-in">
+        <div class="hero-content">
+            <h1>ROSÉ</h1>
+            <p class="hero-desc">"toxic till the end" — A cinematic masterpiece of emotion and sound.</p>
+            <a href="https://open.spotify.com/intl-id/album/7kFyd5oyJdVX2pIi6P4iHE?si=iD6Lh95-RgO0HZtYgfBt9A" target="_blank" class="spotify-btn">
+                <i class="fab fa-spotify"></i> Listen on Spotify
+            </a>
+        </div>
+    </header>
+
+    <main class="content-grid">
+        <section class="card animate-in" id="video">
+            <div class="card-header">
+                <span class="number">01</span>
+                <h2>Official Music Video</h2>
+            </div>
+            <div class="video-container">
+                <video controls loop autoplay muted playsinline>
+                    <source src="rose.mp4" type="video/mp4">
+                </video>
+            </div>
+        </section>
+
+        <section class="card animate-in" id="audio">
+            <div class="card-header">
+                <span class="number">02</span>
+                <h2>Soundscape</h2>
+            </div>
+            <div class="audio-box">
+                <p>Official Music Audio: Toxic Till The End</p>
+                <audio controls>
+                    <source src="rose.mp3" type="audio/mpeg">
+                </audio>
+                
+                <div class="song-meaning">
+                    <h3>Behind The Lyrics</h3>
+                    <p>
+                        "toxic till the end" menggambarkan kompleksitas hubungan yang merusak namun sulit untuk dilepaskan. 
+                        Lagu ini mengeksplorasi perasaan kerentanan, keputusasaan, dan keterikatan emosional yang mendalam 
+                        meskipun menyadari bahwa hubungan tersebut tidak sehat. Vokal emosional Rosé mempertegas narasi 
+                        tentang cinta yang melukai hingga titik terakhir.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="card animate-in" id="gambar">
+            <div class="card-header">
+                <span class="number">03</span>
+                <h2>Visual Gallery</h2>
+            </div>
+            
+            <div class="gallery-wrapper">
+                <button id="showGalleryBtn" class="glass-btn">SHOW VISUAL GALLERY</button>
+                
+                <div id="photoGrid" class="photo-grid hidden">
+                    <div class="photo-item"><img src="https://4kwallpapers.com/images/walls/thumbs_3t/20928.jpg" alt="Rose"></div>
+                    <div class="photo-item"><img src="https://4kwallpapers.com/images/walls/thumbs_3t/21406.jpg" alt="Rose 2"></div>
+                    <div class="photo-item"><img src="https://4kwallpapers.com/images/walls/thumbs_2t/5461.jpg" alt="Rose 3"></div>
+                    <div class="photo-item"><img src="https://4kwallpapers.com/images/walls/thumbs_2t/5411.jpg" alt="Rose 4"></div>
+                    <div class="photo-item"><img src="https://4kwallpapers.com/images/walls/thumbs_2t/22124.jpg" alt="Rose 5"></div>
+                    <div class="photo-item"><img src="https://4kwallpapers.com/images/walls/thumbs_2t/25366.jpg" alt="Rose 6"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="ch.js"></script>
+</body>
+</html>
